@@ -1,4 +1,6 @@
 # americankingdoms-projectsite
+
+Shared KCC newsletter drafting and [signup handler source](https://github.com/VincentDN/kcc-internal/tree/main/tools/newsletter/shopify-signup) now live in KCC Internal. This repository deploys its own Cloudflare Pages site and local function copy using `source:ak_projectsite`. Sync shared handler updates here as part of a reviewed deployment.
 The project website for https://american-kingdoms.com/
 
 ## Roadmap notes (raise these next time we pick up site work)
